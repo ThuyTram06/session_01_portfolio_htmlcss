@@ -16,6 +16,7 @@
 .hero h1 span {
     background: var(--gradient-primary);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 .hero p {
