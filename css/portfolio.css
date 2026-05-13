@@ -9,11 +9,21 @@
     overflow: hidden;
     border-radius: var(--radius-md);
 }
-.portfolio-item img {
-    width: 100%;
-    aspect-ratio: 4/3;
-    object-fit: cover;
-    transition: 0.5s;
+.portfolio-item:hover img {
+    transform: scale(1.1);
+}
+.portfolio-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    opacity: 0;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
 }
 @media (max-width: 1024px) {
     .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
