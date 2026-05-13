@@ -1,0 +1,27 @@
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+    align-items: center;
+}
+.about-image img {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    border: 5px solid var(--color-dark-2);
+}
+.about-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.about-content h2 span {
+    color: var(--color-primary);
+}
+.about-content p {
+    color: var(--color-muted);
+    margin-bottom: 1rem;
+}
+@media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; text-align: center; }
+}
