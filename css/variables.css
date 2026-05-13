@@ -1,0 +1,14 @@
+:root {
+    --color-primary: #6366f1;
+    --color-secondary: #8b5cf6;
+    --color-dark: #0f172a;
+    --color-dark-2: #1e293b;
+    --color-light: #f8fafc;
+    --color-muted: #94a3b8;
+    --color-text: #e2e8f0;
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    --font-main: 'Inter', sans-serif;
+    --radius-md: 12px;
+    --radius-full: 9999px;
+    --header-height: 70px;
+}
