@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/skills.css">
     <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
     <header>
@@ -31,27 +32,29 @@
         <a href="#portfolio" class="cta-button">View My Work</a>
     </section>
 
-    <section id="about" class="container">
-        <div class="about-grid">
-            <div class="about-image">
-                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=ThuyTram" alt="Profile">
+    <section id="contact" class="container">
+        <h2 style="text-align:center; font-size: 2.5rem;">Get In <span>Touch</span></h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>Feel free to reach out for collaborations or just a friendly hello.</p>
+                <p>Email: tramjk01@gmail.com</p>
             </div>
-            <div class="about-content">
-                <h2>About <span>Me</span></h2>
-                <p>I'm a passionate developer with 3+ years of experience building web applications.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio" class="container">
-        <h2 style="text-align:center; font-size: 2.5rem;">My <span>Portfolio</span></h2>
-        <div class="portfolio-grid">
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P1"></div>
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P2"></div>
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P3"></div>
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P4"></div>
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P5"></div>
-            <div class="portfolio-item"><img src="https://via.placeholder.com/400x300" alt="P6"></div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
         </div>
     </section>
 </body>
